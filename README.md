@@ -17,8 +17,8 @@ aplicacion SIO EXP al relay estable.
 
 ## Despliegue con un clic
 
-El boton empezara a funcionar cuando este contenido se publique en:
-`https://github.com/gazapo-ai/gazapo-link-relay-sio-exp`.
+Usa este boton para copiar la plantilla a tus propias cuentas de GitHub y
+Cloudflare sin instalar programas:
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/gazapo-ai/gazapo-link-relay-sio-exp)
 
